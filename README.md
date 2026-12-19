@@ -2,6 +2,8 @@
 
 # 1ClickWebsite MCP Server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-bennettblackcode-1clickwebsite-mcp-7b80c9f8/badge.svg)](https://www.tensorblock.co/mcp/servers/github-bennettblackcode-1clickwebsite-mcp-7b80c9f8)
+
 Official remote MCP server for [1ClickWebsite](https://www.1clickwebsite.ai), the AI WordPress website builder for agencies. Let Claude, ChatGPT, Cursor, Cline or any MCP client build and edit WordPress websites for local service businesses, and run Lead Gen demo-site batches.
 
 - **Endpoint:** `https://www.1clickwebsite.ai/api/mcp` (Streamable HTTP)
